@@ -1,0 +1,30 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Count 1 /Kids [3 0 R] >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >> endobj
+4 0 obj << /Length 898 >> stream
+BT /F1 12 Tf 72 760 Td (FYP Handbook RAG Pipeline Note) Tj ET
+BT /F1 12 Tf 72 744 Td (Generated: 2025-11-17 23:15) Tj ET
+BT /F1 12 Tf 72 728 Td (Chunking: ~320 words, 25% overlap, per-page extraction with page metadata.) Tj ET
+BT /F1 12 Tf 72 712 Td (Model: all-MiniLM-L6-v2 [SentenceTransformer], FAISS IndexFlatIP.) Tj ET
+BT /F1 12 Tf 72 696 Td (Retrieval: top_k=5, cosine similarity; threshold=0.25 drop to fallback.) Tj ET
+BT /F1 12 Tf 72 680 Td (Prompt: Answer only from context; cite pages as [p. X]; admit unknowns.) Tj ET
+BT /F1 12 Tf 72 664 Td (UI: Streamlit text box + Ask button; expandable sources with scores.) Tj ET
+BT /F1 12 Tf 72 648 Td (Generation: Gemini 2.5 Flash via GEMINI_API_KEY [optional].) Tj ET
+BT /F1 12 Tf 72 632 Td (To validate: run ingest.py then streamlit run app.py.) Tj ET
+BT /F1 12 Tf 72 616 Td (Screenshots: add two Q&A runs with cited pages [placeholder].) Tj ET
+endstream endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001190 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1260
+%%EOF
